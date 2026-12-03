@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#b8eaff">
+  <title>Funda's Run — Kutu Parkuru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Funda's Run ana sayfa">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>FUNDA'S RUN</span>
+      </a>
+      <div class="top-note"><span class="sparkle">✳</span> Kutudan kutuya, altından altına!</div>
+    </header>
+
+    <section class="game-card" aria-label="Funda's Run oyunu">
+      <div class="game-heading">
+        <div>
+          <p class="eyebrow">KUTULARIN ÜSTÜNDE PARKUR MACERASI</p>
+          <h1>Funda's <span>Run</span></h1>
+        </div>
+        <div class="scoreboard" aria-live="polite">
+          <div class="score-box"><span>SKOR</span><strong id="score">0000</strong></div>
+          <div class="score-divider"></div>
+          <div class="score-box best"><span>EN İYİ</span><strong id="best-score">0000</strong></div>
+          <div class="score-divider"></div>
+          <div class="score-box wallet"><span>ALTIN</span><strong id="coin-count">000</strong></div>
+        </div>
+      </div>
+
+      <section class="market-panel" aria-label="Oyun marketi">
+        <div class="market-intro"><span class="market-icon" aria-hidden="true">🛒</span><span><strong>Mini Market</strong><small>Bir koşuda bir kez kullanılır</small></span></div>
+        <div class="market-item"><span class="item-icon" aria-hidden="true">💥</span><span class="item-copy"><strong>Kutu Patlatıcı</strong><small>Öndeki kutuyu tek atışta parçalar</small></span><span class="item-price">🟡 15</span><button class="buy-button" id="buy-button" type="button">Satın al</button></div>
+        <div class="weapon-status" id="weapon-status" aria-live="polite">Henüz eşya alınmadı</div>
+      </section>
+
+      <div class="game-frame" id="game-frame">
+        <canvas id="game-canvas" aria-label="Funda'yı kutuların üzerinde tut. Boşlukla zıpla, altınları topla."
+          role="img"></canvas>
+
+        <div class="overlay" id="overlay">
+          <div class="overlay-card" id="overlay-card">
+            <div class="mascot-badge funda-badge" aria-hidden="true"><span>♀</span><i>✦</i></div>
+            <p class="overlay-kicker" id="overlay-kicker">FUNDA PARKURA ÇIKIYOR</p>
+            <h2 id="overlay-title">Kutudan kutuya,<br>hadi Funda!</h2>
+            <p class="overlay-copy" id="overlay-copy">Kutuların üstünde koş, boşluklarda zıpla, altınları topla. Aşağı düşersen koşu biter.</p>
+            <button class="play-button" id="play-button" type="button">
+              <span id="button-label">Oyuna başla</span><span class="button-arrow" aria-hidden="true">→</span>
+            </button>
+            <p class="control-hint" id="control-hint"><kbd>SPACE</kbd> ile çift zıpla · <kbd>F</kbd> ile kutuyu patlat</p>
+          </div>
+        </div>
+        <div class="live-hint" id="live-hint" aria-hidden="true"><span>↑</span> Boşlukta zıpla!</div>
+        <div class="season-chip" id="season-chip" aria-live="polite"><span id="season-icon">🌱</span><span id="season-name">İlkbahar</span></div>
+        <div class="touch-controls" aria-label="Dokunmatik oyun kontrolleri">
+          <button class="touch-jump" id="touch-jump" type="button" aria-label="Zıpla">↑</button>
+          <button class="touch-crouch" id="touch-crouch" type="button" aria-label="Eğil ve hızlı alçal">↓</button>
+        </div>
+        <button class="weapon-button" id="weapon-button" type="button" aria-label="Kutu patlatıcıyı kullan" hidden>💥 <span>ATEŞ ET</span></button>
+        <button class="sound-chip" id="sound-chip" type="button" aria-label="Ses kapalı" title="Ses aç/kapat">♫ <span>SESSİZ</span></button>
+      </div>
+
+      <footer class="game-footer">
+        <span class="tip-icon" aria-hidden="true">✦</span>
+        <span><strong>Kontroller:</strong> <kbd>SPACE</kbd> ile çift zıpla · <kbd>↓</kbd> ile hızlı alçal · <kbd>F</kbd> ile kutuyu patlat. Kutulara çarpmak oyunu bitirmez!</span>
+        <span class="footer-dots" aria-hidden="true">•••</span>
+      </footer>
+    </section>
+
+    <p class="page-footnote">Funda'nın tek canı var; altınların ve şansın bol olsun. <span>♥</span></p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
